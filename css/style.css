@@ -1,0 +1,394 @@
+/* All Common CSS Start */
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a,
+a:hover {
+  display: inline-block;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+  
+}
+.svg {
+  z-index: -1;
+}
+/* All common CSS End */
+
+/* Header Part Start */
+.nav-link {
+  color: #212832;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+}
+.sign a {
+  border: 1px solid black;
+  padding: 5px 15px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  color: #212832;
+  border-radius: 5px;
+}
+.sign select {
+  border: none;
+}
+
+select {
+  background: transparent;
+}
+
+/* Header Part Start */
+
+/* Banner Part Start */
+.bannerInfo h5 {
+  color: coral;
+  font-weight: bold;
+  font-family: "Poppins", sans-serif;
+}
+.bannerInfo p {
+  color: #5e6282;
+  font-size: 16px;
+  line-height: 30px;
+  width: 400px;
+}
+.bt {
+  color: #5e6282;
+  font-size: 16px;
+  line-height: 30px;
+}
+.bannerInfo img {
+  padding: 40px 0;
+}
+.bannerInfo {
+  padding: 100px 0;
+}
+.bannerInfo .golla i {
+  color: white;
+}
+
+.golla {
+  width: 40px;
+  height: 40px;
+  background: #ff6d4a;
+  border-radius: 50%;
+  color: #fff;
+  font-size: 20px;
+  text-align: center;
+  line-height: 100px;
+  font-family: sans-serif;
+  text-transform: uppercase;
+  animation: animate-pulse 3s linear infinite;
+  margin-left: 20px;
+
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@keyframes animate-pulse {
+  0% {
+    box-shadow:
+      0 0 0 0 rgba(255, 109, 74, 0.7),
+      0 0 0 0 rgba(255, 109, 74, 0.7);
+  }
+  40% {
+    box-shadow:
+      0 0 0 50px rgba(255, 109, 74, 0),
+      0 0 0 0 rgba(255, 109, 74, 0.7);
+  }
+  80% {
+    box-shadow:
+      0 0 0 50px rgba(255, 109, 74, 0),
+      0 0 0 30px rgba(255, 109, 74, 0);
+  }
+  100% {
+    box-shadow:
+      0 0 0 0 rgba(255, 109, 74, 0),
+      0 0 0 30px rgba(255, 109, 74, 0);
+  }
+}
+
+/* Banner Part Start */
+
+/* Categpry Part Start */
+
+.heading h2 {
+  color: #14183e;
+  font-size: 50px;
+  font-family: "Poppins", sans-serif;
+}
+.heading span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #14183e;
+}
+.mic {
+  width: 80%;
+  margin: auto;
+}
+.info {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background-color: #fff;
+  transition: all linear 0.4s;
+}
+.box-text {
+  color: #5e6282;
+  font-size: 16px;
+  line-height: 20px;
+  width: 180px;
+  margin: auto;
+}
+.komla {
+  width: 80px;
+  height: 90px;
+  background-color: #ff6d4a;
+  border-bottom-right-radius: 20px;
+  border-top-left-radius: 20px;
+
+  position: absolute;
+  top: 250px;
+  left: 0;
+  z-index: -1;
+  visibility: hidden;
+}
+.info:hover .komla {
+  visibility: visible;
+}
+.info:hover {
+  box-shadow: 0px 10px 50px rgb(176, 174, 174);
+}
+/* Categpry Part Start */
+
+/* Destination Part Start */
+.img {
+  width: 100%;
+  height: 400px;
+  background: url(../images/ChatGPT\ Image\ Aug\ 26\,\ 2026\,\ 03_48_09\ PM.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.img {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+.information {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+  box-shadow: 5px 5px 50px grey;
+}
+/* Destination Part Start */
+
+/* Red Part Start */
+.red{
+    padding: 120px 0;
+    margin-left: 100px;
+
+}
+.card{
+    border-radius: 20px;
+     box-shadow: 
+        25px -20px 50px rgba(135, 206, 235, 0.35),
+        0 10px 30px rgba(0, 0, 0, 0.08);
+}
+.picture{
+    width:50px;
+    height:50px;
+    background-image: url(../images/round.png);
+     background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.hover{
+    top:60%;
+    left:30%;
+    box-shadow: 2px 2px 50px grey;
+    border-radius: 20px;
+    width:100%;
+    visibility: hidden;
+}
+.red:hover .hover{
+ visibility: visible;
+}
+/* Red Part Start */
+
+/* Slider Part Start */
+
+.carousel-control-prev{
+    left:85% !important;
+    top:10%;
+}
+.dots {
+    position: absolute;
+    top: 184px;
+    left: -420px;
+    width: 100px;
+    height: 20px;
+}
+
+.carousel-indicators [data-bs-target] {
+    width: 30px;
+    border-radius: 50%;
+    height: 30px;
+    background-color: #ff6d4a;
+}
+/* Slider Part Start */
+
+  /* ---- Partner logos row ---- */
+  .partners-row{
+    padding: 30px 0;
+  }
+  .partner-item{
+    font-weight: 700;
+    font-size: 1.1rem;
+    color:#8a8f98;
+    text-align:center;
+  }
+
+  /* ---- Subscribe section ---- */
+  .subscribe-section{
+background: url(../images/bg.png);
+background-repeat: no-repeat;
+background-position:center ;
+background-size: cover;
+
+    border-radius: 24px;
+    padding: 100px 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .subscribe-section h2{
+    color:#3b3a50;
+    font-weight:700;
+    max-width: 650px;
+    margin: 0 auto 35px auto;
+  }
+  .subscribe-form{
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .subscribe-form .form-control{
+    border:none;
+    padding: 12px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  }
+  .subscribe-form .btn-subscribe{
+    background: linear-gradient(90deg,#ff7e5f,#feb47b);
+    color:#fff;
+    border:none;
+    padding: 12px 30px;
+    font-weight:600;
+    white-space: nowrap;
+  }
+  .subscribe-form .btn-subscribe:hover{
+    opacity:0.9;
+    color:#fff;
+  }
+  .floating-btn{
+    position:absolute;
+    top: 25px;
+    right: 25px;
+    width: 55px;
+    height:55px;
+    background:#5b57e8;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    box-shadow: 0 6px 15px rgba(91,87,232,0.4);
+  }
+
+  /* ---- Footer ---- */
+  footer{
+    padding: 60px 0 25px 0;
+  }
+  footer .brand{
+    font-weight:800;
+    font-size:1.6rem;
+    color:#2b2b40;
+  }
+  footer .brand-desc{
+    color:#9a9ba5;
+    font-size:0.85rem;
+    max-width: 220px;
+  }
+  footer h6{
+    font-weight:700;
+    color:#2b2b40;
+    margin-bottom: 18px;
+  }
+  footer ul{
+    list-style:none;
+    padding:0;
+  }
+  footer ul li{
+    margin-bottom:10px;
+  }
+  footer ul li a{
+    color:#8a8f98;
+    text-decoration:none;
+    font-size:0.9rem;
+  }
+  footer ul li a:hover{
+    color:#5b57e8;
+  }
+  .social-icons a{
+    width:36px;
+    height:36px;
+    border-radius:50%;
+    background:#f2f2f7;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    margin-left:8px;
+    color:#555;
+    text-decoration:none;
+  }
+  .social-icons a.insta{
+    background: radial-gradient(circle at 30% 30%, #feda75, #d62976 60%, #4f5bd5);
+    color:#fff;
+  }
+  .store-badges img{
+    height:38px;
+    margin-top:10px;
+    margin-right:8px;
+  }
+  .store-badge{
+    display:inline-block;
+    background:#000;
+    color:#fff;
+    border-radius:8px;
+    padding:6px 14px;
+    font-size:0.75rem;
+    margin-top:10px;
+    margin-right:8px;
+  }
+  .copyright{
+    border-top:1px solid #eee;
+    margin-top:40px;
+    padding-top:20px;
+    text-align:center;
+    color:#a5a5b0;
+    font-size:0.85rem;
+  }
+  .subscribe-section{
+
+  }
